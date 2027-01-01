@@ -1,0 +1,27 @@
+{
+  "split": 41000,
+  "profile": "Common",
+  "workload": "wrist",
+  "seeds": [
+    3,
+    4,
+    5
+  ],
+  "labs": "abcdefghijkl",
+  "retention": {
+    "Full": "all",
+    "Orders-only": "booked"
+  },
+  "cap": 1024,
+  "selector": "batch",
+  "monitor": "RLR-P",
+  "G": 2,
+  "delta": 0.01,
+  "stream_base": 81224,
+  "stream": 19,
+  "diagnostic_stream": 91,
+  "order": "Full first if (seed + zero-based lab index) is even",
+  "threads": 1,
+  "diagnostic_per_revised_edge": 64,
+  "probe_cap": 16
+}
